@@ -1,0 +1,7 @@
+package com.platform.adminroles.domain.exception;
+
+public class AdminUserNotFoundException extends RuntimeException {
+    public AdminUserNotFoundException(String message) {
+        super(message);
+    }
+}
